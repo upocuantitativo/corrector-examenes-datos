@@ -1,6 +1,6 @@
 {
-  "version": 1796260929,
-  "trained_at": "2026-12-03T01:22:09.476853+00:00Z",
+  "version": 1796355946,
+  "trained_at": "2026-12-04T03:45:46.901074+00:00Z",
   "type": "heuristic",
   "n_samples": 0,
   "note": "pocos datos: la app usa su heurística por defecto"
